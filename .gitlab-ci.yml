@@ -16,6 +16,8 @@ variables:
   DOCKER_HOST: tcp://docker:2375
   DOCKER_TLS_CERTDIR: ""
 
+  
+# docker image build and push to GCR
 build_docker_image:
   stage: build
   before_script:
