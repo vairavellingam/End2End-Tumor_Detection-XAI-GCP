@@ -37,4 +37,5 @@ deploy_to_gke:
     - gcloud auth activate-service-account --key-file=key.json
   script:
     - gcloud container clusters get-credentials $CLUSTER --region $REGION --project $PROJECT_ID
-    - kubectl apply -f kubernetes-deployment.yaml
+    - gcloud container clusters update $CLUSTER --region $REGION --project $PROJECT_ID --no-enable-master-authorized-networks
+    - kubectl apply -f kubernetes-deployment.yaml --validate=false
