@@ -20,7 +20,6 @@ COPY . .
 ## Run setup.py
 RUN pip install --no-cache-dir -e .
 
-# Used PORTS
 EXPOSE 8000
 
 # Run the app 

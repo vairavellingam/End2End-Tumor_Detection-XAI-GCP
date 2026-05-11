@@ -1,6 +1,4 @@
 """
-logger.py
-─────────
 Centralised logger with automatic daily file rotation.
 - Console output at INFO level.
 - One log file per day: backend/logs/YYYY-MM-DD.log

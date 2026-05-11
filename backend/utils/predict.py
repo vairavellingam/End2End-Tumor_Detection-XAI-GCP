@@ -1,6 +1,4 @@
 """
-predict.py
-──────────
 Model inference utilities.
 """
 
