@@ -3,6 +3,7 @@
 OncoScan AI is a full-stack medical imaging application designed for detecting tumors in MRI and Breast Scan images. It leverages deep learning (CNNs) to provide real-time predictions and GradCAM (Gradient-weighted Class Activation Mapping) visualizations to highlight areas of medical interest.
 
 The project encompasses a modern ML deployment stack, including a FastAPI backend serving the model, Docker containerization, and continuous integration and deployment to Kubernetes using GitLab CI/CD.
+Pretrained models are hosted on Hugging Face for scalable and efficient inference deployment.
 
 ## 🏗️ Project Architecture
 
