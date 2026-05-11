@@ -7,7 +7,6 @@ stages:
   - build
   - deploy
 
-# Variables for GCP and Docker configuration
 variables:
   PROJECT_ID: "tumor-detector-496006"
   REGION: "us-central1"
@@ -29,7 +28,7 @@ build_docker_image:
     - docker build -t $REGISTRY/$PROJECT_ID/$REPO/mlops-app:latest .
     - docker push $REGISTRY/$PROJECT_ID/$REPO/mlops-app:latest
 
-# deploy to kubernetes cluster on GKE
+
 deploy_to_gke:
   stage: deploy
   before_script:
